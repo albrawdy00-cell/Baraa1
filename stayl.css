@@ -1,0 +1,9 @@
+.baraa{
+    background-color: gray;
+    width: 200px;
+    height: 200px;
+    transition: 4s;
+}
+.baraa:hover{
+     transform: translateY(-12px) scale(1.05) rotate(-2deg);
+}
